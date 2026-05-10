@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# 虚拟环境
+site-packages/
+pip-wheel-metadata/
+share/python-wheels/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.ropeproject
+
+# 操作系统
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.bak
+
+# 项目特定
+test/          # test 文件夹整个忽略
+output/        # 输出文件夹（如果有）
+*.log
+*.tmp
+*.temp
+*.xlsx
+*.xls
+*.csv
+*.pyc
+
+# 模型文件（太大，不提交）
+*.bin
+*.safetensors
+*.gguf
+
+# Ollama 相关
+ollama.log
+
+# 打包文件
+dist/
+build/
+*.egg-info/
+*.whl
+
+# 配置文件（如果包含敏感信息）
+config.local.*
+*.secret.*
+.env
